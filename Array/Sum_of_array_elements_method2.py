@@ -1,0 +1,1 @@
+arr = input("Enter elements separated by space: ")
